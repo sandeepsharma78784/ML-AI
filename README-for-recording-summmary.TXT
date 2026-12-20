@@ -127,6 +127,112 @@ aaj tk ka practical video pdf zip sb upload next lecture will be on 9 sep 2026
         linkedlist or tree or expression pool wala.
         uploaded zip and lecture till date.
 
+25 sep cancelled
+
+28 sep uploladed
+7 oct uploladed
+9 oct uploladed
+12 oct uploladed
+26 oct uploladed
+28 oct uploladed
+30 oct uploladed
+
+
+2 nov uploladed
+4 nov  uploladed
+16 nov , uploladed
+         very imp , bahut dino baad lecture hua
+        aaj k lecture k end me kuch R&D se related discuss kiya ki kese R&D hoti he
+        kese usko ek intro mana jaata he kese phir ek phd us pr mathphodi kr k nayi disha deta he.
+18 nov  uploladed
+20 nov cancelled
+
+        28-sep se 18 nov 2026 tk ki zip upload nahi he no need, see only video lectures.
+        direct 23 nov ki zip updated he and uske baad sidhi 7 dec se
+        jisme bs 2 files rahegi.
+23 nov, uploladed
+    kuch acchi chize discuss kari sir ne , related to carrer and isme humne smjha ki 
+    kese kisi chiz ko bnane me kitna time lgta he but baad me vo heera bn jaata he
+    gpt bnane walo ne bahut saalo se mehnet ki , ya python ki lib walo ne bahut mehnet kri.
+    5 saal lage unko.
+    also gta walo ko 5 saal lage 4 se 5 version pr switch krne me.
+    also aaj last ml-3.zip me vo ndarray ki coding
+    iske baad pura sb kuch change kr diya sir ne 
+    7 dec 2026 se ml-3 k content me bs 2 files tensor.cpp and dataset.cpp
+
+
+25 uploladed
+   nov aaaj bhi vahi research wali baat kri and QT and HFT and kese esi firms me entry lena he.
+   next lecture 30 nov ko hoga.
+30 uploladed
+   nov, 3 minute ka lecture tha
+
+
+
+dec 2026  me 5 lecture hue.
+2,4 dec cancellled,
+7 dec , uploladed 
+        yaha se kuch naya shuru he cpp26 k features bhi 
+        7 dec wale me program smjhaya tensor.cpp file donwload krna he.
+        https://thinkingmachines.in/downloads/tensor.cpp
+        humne donwload kr li he is folder me: newStartingcpp26-from-7Dec2026
+9 Dec uploladed
+       aaj bhi bahut achi achi baate hui , gre and all the things how to prepare,
+        kese ek bchha room se bahar nahi niklta tha and 2.3 crore ka package laga uska.
+        file tensor-1.cpp
+
+11 Dec uploladed
+        aaj or bhi majedar baat sikhi,  sunday ko eod donwload krna he code.
+        expression evaluation and pool managagment using marker 
+        also frined function k concept ko sir ne kese apne kaam ke liye istemal kiya.
+        friend function kyu aaya and kya concept ye clear hua.
+        friend function is not member of class usko this k sath ya class k refrence variable ka
+        sath use nahi kr skte.
+
+        cpp me bhi 2 tarike se object bnte he.
+        aaa a;
+        and aaa b =new aaa()
+
+        a k sath . lagega a.
+        and b k sath -> lagega b-> coz b is pointer and a is reference variable.
+        ese hi parameter me 
+        recieveing end pr somefunc(aaa &a, aaa *b)
+        to a is reference variable and b is pointer.
+        pass krne k liye.
+        aaa a;
+        somefunc(a, &a)
+
+        aaa b=new aaa();
+        somefunc(*b, b) ese krna pdega. 
+        b ek pointer he usme object ka reference rkha he isliye *b 
+        and ek me recieveing enf pr pointer he to direct b.
+
+
+16 dec  uploladed
+        aaj ki ml3.zip me tensor.cpp and dataset.cpp
+
+18 dec uploladed
+        aaj ki ml3.zip me tensor.cpp and dataset.cpp updated 
+
+
+aaj tk ka sb up to date.
+21 dec 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
